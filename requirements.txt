@@ -1,0 +1,8 @@
+numpy
+numpy-stl
+meshcut
+shapely>=2.0
+PyQt5
+PyOpenGL
+matplotlib
+svgwrite
